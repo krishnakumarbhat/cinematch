@@ -19,4 +19,4 @@ echo "Backend:  http://localhost:5002"
 echo "API:      http://localhost:5002/api/health"
 echo ""
 
-exec python 00_main.py
+exec python main.py

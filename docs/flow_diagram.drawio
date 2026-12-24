@@ -5,8 +5,8 @@
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
 
-        <!-- 00_main.py -->
-        <mxCell id="n1" value="00_main.py&#xa;Entry Point" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+        <!-- main.py -->
+        <mxCell id="n1" value="main.py&#xa;Entry Point" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;" vertex="1" parent="1">
           <mxGeometry x="640" y="40" width="200" height="60" as="geometry"/>
         </mxCell>
 

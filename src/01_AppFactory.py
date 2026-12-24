@@ -4,7 +4,7 @@ AppFactory — Creates and configures the Flask application.
 Why factory pattern: allows test isolation and multiple app configurations
 without global state leaking between test runs.
 
-Execution: 00_main.py → HERE → 02_Routes.py
+Execution: main.py → HERE → 02_Routes.py
 """
 from __future__ import annotations
 

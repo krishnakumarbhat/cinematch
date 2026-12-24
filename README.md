@@ -15,7 +15,7 @@ AI-powered movie, series, and anime recommendation engine using 4 ML algorithms.
 
 ```
 cinematch/
-├── 00_main.py                          ← Entry point (starts Flask on :5002)
+├── main.py                          ← Entry point (starts Flask on :5002)
 ├── .env                                ← Environment config
 ├── .gitignore
 ├── Dockerfile
@@ -64,7 +64,7 @@ cinematch/
 ## Execution Flow
 
 ```
-00_main.py
+main.py
     │
     ▼
 01_AppFactory.py ──→ create_app()
@@ -110,14 +110,14 @@ pip install -r requirements.txt
 cd frontend && npm install && npm run build && cd ..
 
 # Run
-python 00_main.py
+python main.py
 ```
 
 ### Development
 
 ```bash
-# Terminal 1: Backend
-python 00_main.py
+# Terminal 1: Backend with reload and debugger (only reachable from this computer)
+FLASK_DEBUG=1 python main.py
 
 # Terminal 2: Frontend dev server (hot reload on :3000, proxies API to :5002)
 cd frontend && npm run dev
